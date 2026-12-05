@@ -5,7 +5,7 @@
 - 下一阶段：**无**（phase-09 是最后一个阶段；不自动进入）
 - 代码版本：仍为 phase-08 代码 `ef8c540`；`git diff ef8c540..HEAD` 只有 docs；phase-09 **没有修改功能代码**
 - 当前分支：`develop`（未新建/切换/重置分支）
-- HEAD：phase-09 docs 推送后为当前 HEAD；验收文档提交 `84f858d`；被验收代码起点 `b4c66a1`
+- HEAD：本次 docs 提交后为当前 HEAD；`main` 与 `opusmc-integration` 已包含完整项目；被验收代码起点 `b4c66a1`
 
 ## Git
 
@@ -13,13 +13,14 @@
 |---|---|
 | 仓库 | `D:\ds\REA\opusmc` |
 | 当前分支 | `develop`（跟踪 `origin/opusmc-integration`） |
-| HEAD | phase-09 docs 提交为当前 HEAD（提交后）；被验收代码起点 `b4c66a1` |
+| HEAD | 本次 docs 提交后为当前 HEAD；`main`/`opusmc-integration` 指向同一提交；代码 `ef8c540` |
 | phase-09 | **带条件验收通过（用户 2026-11-14）；docs 已推送 `origin/opusmc-integration`；代码 `ef8c540` 未改** |
 | phase-08 | **验收结束（真实设备用户实测）；代码 `ef8c540`；docs `d8b237a`/`597a15f`；已推送 `origin/opusmc-integration`** |
 | phase-07 | **验收结束（2026-11-13）；代码 `508fcc8`；docs `a2bdb0e`；已推送** |
 | 工作区 | phase-08 代码/文档已提交；phase-09 docs 已提交并推送；另有 1 个与本阶段无关的未跟踪文件 `REAopusmc<U+F022>`；无 stash |
 | 远程 | phase-07/08/09 已推送 `origin/opusmc-integration`；**2026-12-05 `main` 快进到 `opusmc-integration`（默认 clone 完整可运行）**；未强推；PR #1 状态见 GitHub |
-| GitHub 默认分支 | `main` 于 2026-12-05 更新为 `opusmc-integration` 的完整项目；`git clone` 后无需 `--branch` |
+| GitHub 默认分支 | `main` 于 2026-12-05 快进到 `opusmc-integration`（`de76dfd`）；`git clone` 后无需 `--branch` |
+| 默认克隆验证 | 2026-12-05：默认 `git clone` 得 5,018 个文件、87 个页面脚本、4,849 个音效、14 个 server 文件；服务器启动、页面、音效、WebSocket、建房/加入/方块同步全部 PASS |
 | 历史代码 | phase-06 `b4833b8`；phase-05 `817bad3`；phase-04 `553ceed`；phase-03 `025cba8`；phase-02 `a9dc47b`；phase-01 `15154bd`；基线 `2798c08` |
 
 > `D:\Projects\OpusMC` 仍是 phase-01 副本；phase-02/03/04/05/06/07/08 只在 `D:\ds\REA\opusmc`。如以那份为准，

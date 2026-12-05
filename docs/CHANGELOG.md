@@ -2,6 +2,17 @@
 
 格式：`阶段 — 日期 — 提交 — 内容`。只记录进入仓库的变更；待验收阶段变更明确标注“工作区变更，未提交”。
 
+## GitHub 默认分支可运行 — 2026-12-05 — `de76dfd`（docs）+ `main` 快进
+
+- 修改原因：GitHub 默认分支 `main` 原来只有 `README.md`；直接 `git clone` 得不到游戏。
+- 变更：在 `README.md` 增加“从 GitHub 克隆快速开始”（Node.js 20+、无需 `npm install`、启动命令、
+  `server/data` 自动创建）；将 `main` 快进到 `opusmc-integration`（`de76dfd`）；不修改游戏代码。
+- 验证：默认 `git clone` 得 5,018 个文件、87 个页面脚本、4,849 个音效、14 个 `server/` 文件；
+  `node server\index.mjs` 启动、`/healthz` 200、页面/`js/game.js`/音效 200、WebSocket hello、
+  建房/加入/方块同步 5/5 PASS；`server/data` 自动创建且不被 Git 跟踪。
+- 未改动：`server` 协议、存档结构、账号/访客逻辑、页面脚本。
+- 状态：`main` 与 `opusmc-integration` 均指向完整项目；未 force push。
+
 ## phase-09 完整验收 — 2026-11-14 — docs 已推送 `origin/opusmc-integration`（`84f858d`）；代码未改（仍 `ef8c540`）
 
 > 起点 HEAD `b4c66a1`（phase-08 docs 推送记录）；被验收代码 = phase-08 `ef8c540`
