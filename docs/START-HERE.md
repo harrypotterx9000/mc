@@ -51,7 +51,7 @@
 | phase-08 | **验收结束（真实设备用户实测）；代码 `ef8c540`；docs `d8b237a`/`597a15f`；已推送** |
 | phase-09 | **带条件验收通过（用户 2026-11-14）；docs 已推送 `origin/opusmc-integration`；代码 `ef8c540` 未改** |
 | 远程 | phase-05/07/08/09 已推送 `origin/opusmc-integration`；phase-06 未推送；**2026-12-05 `main` 快进到 `opusmc-integration`，默认 clone 完整可运行**；未强推 |
-| GitHub 默认分支 | `main` 包含完整项目（2026-12-05，`de76dfd`）；`git clone` 后可直接运行，无需 `--branch` |
+| GitHub 默认分支 | `main` 包含完整项目（2026-12-05）；验证代码提交 `de76dfd`，之后仅 docs 记录；`git clone` 后可直接运行，无需 `--branch` |
 | 默认克隆验证 | 2026-12-05：5,018 文件、87 页面脚本、4,849 音效、14 server 文件；服务器/页面/音效/WS/建房/加入/方块同步 PASS |
 | 标签 | `v0.1.1-context`、`v0.1.0-integration`、`v0.1.0-preproject`、`v0.0.0-original` |
 

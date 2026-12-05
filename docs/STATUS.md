@@ -19,7 +19,7 @@
 | phase-07 | **验收结束（2026-11-13）；代码 `508fcc8`；docs `a2bdb0e`；已推送** |
 | 工作区 | phase-08 代码/文档已提交；phase-09 docs 已提交并推送；另有 1 个与本阶段无关的未跟踪文件 `REAopusmc<U+F022>`；无 stash |
 | 远程 | phase-07/08/09 已推送 `origin/opusmc-integration`；**2026-12-05 `main` 快进到 `opusmc-integration`（默认 clone 完整可运行）**；未强推；PR #1 状态见 GitHub |
-| GitHub 默认分支 | `main` 于 2026-12-05 快进到 `opusmc-integration`（`de76dfd`）；`git clone` 后无需 `--branch` |
+| GitHub 默认分支 | `main` 于 2026-12-05 快进到 `opusmc-integration`；验证代码提交 `de76dfd`，之后仅 docs 记录；`git clone` 后无需 `--branch` |
 | 默认克隆验证 | 2026-12-05：默认 `git clone` 得 5,018 个文件、87 个页面脚本、4,849 个音效、14 个 server 文件；服务器启动、页面、音效、WebSocket、建房/加入/方块同步全部 PASS |
 | 历史代码 | phase-06 `b4833b8`；phase-05 `817bad3`；phase-04 `553ceed`；phase-03 `025cba8`；phase-02 `a9dc47b`；phase-01 `15154bd`；基线 `2798c08` |
 
