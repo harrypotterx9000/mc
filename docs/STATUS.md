@@ -1,6 +1,6 @@
 # 项目状态（STATUS）
 
-- 更新时间：2026-11-14
+- 更新时间：2026-12-05
 - 当前阶段：**phase-09 完整验收 — 带条件验收通过（用户 2026-11-14；真机 E/F 接受 phase-08 证据，本阶段 NOT TESTED）；docs 已提交并推送 `origin/opusmc-integration`（验收文档 `84f858d`）**
 - 下一阶段：**无**（phase-09 是最后一个阶段；不自动进入）
 - 代码版本：仍为 phase-08 代码 `ef8c540`；`git diff ef8c540..HEAD` 只有 docs；phase-09 **没有修改功能代码**
@@ -18,7 +18,8 @@
 | phase-08 | **验收结束（真实设备用户实测）；代码 `ef8c540`；docs `d8b237a`/`597a15f`；已推送 `origin/opusmc-integration`** |
 | phase-07 | **验收结束（2026-11-13）；代码 `508fcc8`；docs `a2bdb0e`；已推送** |
 | 工作区 | phase-08 代码/文档已提交；phase-09 docs 已提交并推送；另有 1 个与本阶段无关的未跟踪文件 `REAopusmc<U+F022>`；无 stash |
-| 远程 | phase-07/08/09 已推送 `origin/opusmc-integration`；未合并、未强推；PR #1 未合并 |
+| 远程 | phase-07/08/09 已推送 `origin/opusmc-integration`；**2026-12-05 `main` 快进到 `opusmc-integration`（默认 clone 完整可运行）**；未强推；PR #1 状态见 GitHub |
+| GitHub 默认分支 | `main` 于 2026-12-05 更新为 `opusmc-integration` 的完整项目；`git clone` 后无需 `--branch` |
 | 历史代码 | phase-06 `b4833b8`；phase-05 `817bad3`；phase-04 `553ceed`；phase-03 `025cba8`；phase-02 `a9dc47b`；phase-01 `15154bd`；基线 `2798c08` |
 
 > `D:\Projects\OpusMC` 仍是 phase-01 副本；phase-02/03/04/05/06/07/08 只在 `D:\ds\REA\opusmc`。如以那份为准，

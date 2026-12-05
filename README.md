@@ -2,6 +2,26 @@
 
 独立的浏览器体素游戏（WebGL2），不依赖 B 站 Toy 容器或账号。支持单人和自建服务器多人。
 
+## 从 GitHub 克隆快速开始
+
+要求：**Node.js 20 或更新版本**（本项目在 v26 上测试）；**不需要 `npm install`**。
+
+```powershell
+git clone https://github.com/harrypotterx9000/mc.git
+cd mc
+.\start-server.bat      # 仅本机
+# 或 .\start-lan.bat    # 局域网：手机和电脑同一 Wi-Fi
+```
+
+然后用 Chrome / Edge 打开 `http://127.0.0.1:8080/`；局域网则打开 `start-lan.bat` 打印的“游戏地址（局域网）”。
+
+- 首次启动会自动创建 `server/data/`（`worlds/`、`backups/`、`logs/`、`admin-token.txt`），
+  该目录不提交到 Git，也不需要手工准备。
+- 单人静态页面：`node scripts\serve.mjs`，再打开 `http://127.0.0.1:8080/`。
+- 默认 `main` 分支包含完整项目；更新已有克隆：`git pull`。
+- 局域网防火墙、邀请码和多人加入见 [`docs/deployment/LAN.md`](docs/deployment/LAN.md)；
+  公网 HTTPS/WSS 见 [`docs/deployment/REMOTE.md`](docs/deployment/REMOTE.md)。
+
 ## 运行
 
 ### 多人 + 页面（自建服务器，推荐）

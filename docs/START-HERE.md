@@ -42,7 +42,7 @@
 |---|---|
 | 仓库 | `D:\ds\REA\opusmc`（会话工作区） |
 | 当前分支 | `develop`（跟踪 `origin/opusmc-integration`） |
-| HEAD | `b4c66a1`（phase-08 docs 推送记录，远程 HEAD 相同）；phase-08 代码 `ef8c540` |
+| HEAD | 本次 README 提交后为当前 HEAD；phase-09 docs 起点 `0be78ea`；phase-08 代码 `ef8c540` |
 | 代码基线 | `2798c08`（`v0.1.0-integration`） |
 | phase-01/02/03/04 代码 | `15154bd` / `a9dc47b` / `025cba8` / `553ceed` |
 | phase-05 | **已验收（2026-11-12），代码 `817bad3`** |
@@ -50,7 +50,8 @@
 | phase-07 | **验收结束（2026-11-13）；代码 `508fcc8`；docs `a2bdb0e`；已推送** |
 | phase-08 | **验收结束（真实设备用户实测）；代码 `ef8c540`；docs `d8b237a`/`597a15f`；已推送** |
 | phase-09 | **带条件验收通过（用户 2026-11-14）；docs 已推送 `origin/opusmc-integration`；代码 `ef8c540` 未改** |
-| 远程 | phase-05/07/08/09 已推送 `origin/opusmc-integration`；phase-06 未推送；PR #1 未合并；未强推 |
+| 远程 | phase-05/07/08/09 已推送 `origin/opusmc-integration`；phase-06 未推送；**2026-12-05 `main` 快进到 `opusmc-integration`，默认 clone 完整可运行**；未强推 |
+| GitHub 默认分支 | `main` 包含完整项目（2026-12-05）；`git clone` 后可直接运行，无需 `--branch` |
 | 标签 | `v0.1.1-context`、`v0.1.0-integration`、`v0.1.0-preproject`、`v0.0.0-original` |
 
 ## 4. 运行方式
